@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+    /* background:rgb(247, 0, 0); */
+};
+a{
+    text-decoration: none;
+    display:inline-block;
+}
+ul,ol, li{
+    list-style-type:none;
+}
+img{
+    vertical-align: middle;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.classsss{
+    height: 60px;
+    width: 60px;
+    border-radius:10px;
+}
+.imagesfile{
+    height: 100px;
+    width: 100px;
+    cursor: pointer;
+}
+
+.forhide{
+    display: none;
+}

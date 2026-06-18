@@ -1,0 +1,55 @@
+
+      <div class="container">
+        <div class="row my-10  justify-content-center">
+            <div class="col-md-12">
+                <div class="card-header">
+                    <a href="/addstudent" class="btn btn-danger">All Verified Student</a>
+                    <a href="/createnew" class="btn btn-success">Add New Student</a>
+                    <hr>
+                    <br>
+                    <h1>All Unverified Student</h1>
+                    <hr>
+                </div>
+                <div class="card-body">
+                    <table class="table  table-stripe text-center datatablecreate">
+                        <thead>
+                            <th>Sr:</th>
+                            <th>Photo</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Semister</th>
+                            <th>Name of Versity</th>
+                            <th>Contact</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </thead>
+                        <tbody class="align-middle">
+                <% student.forEach((student , index) => { %>
+                  <tr>
+                    <td><%= index+1 %></td>
+                    <td >
+                        <% if (student.photo=="avatar.png") { %>
+                          <img class="classsss" src="image/<%=student.photo%>" alt="Photo">
+                            <% } else { %>
+                              <img class="classsss" src="/photo/<%= student.photo %>" alt="Photo">
+                        <% } %>
+                      </td>
+                <td><%= student.name %></td>
+                <td><%= student.email %></td>
+                <td><%= student.semister %></td>
+                <td><%= student.versity %></td>
+                <td><%= student.contact %>1</td>
+                <td><a href="#" class="btn btn-danger btn-sm">Unverified</a></td>
+                <td>
+                <a href="" class="btn btn-success"><i class="fas fa-eye"></i></a>
+                <a href="" class="btn btn-info"><i class="fas fa-edit"></i></a>
+                <a href="" class="btn btn-danger"><i class="fas fa-trash"></i></a>
+                </td>
+            </tr>
+                <% }) %>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+      </div>

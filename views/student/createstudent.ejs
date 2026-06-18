@@ -1,0 +1,52 @@
+
+<div class="container my-5  ">
+    <div class="row  justify-content-center ">
+        <div class="col-md-5">
+            <div class="card">
+                <div class="card-header">
+                    <a href="/addstudent" type="btn btn-success"  class="btn btn-success" value="Back">Home</a>
+                    <a href="/addstudent" type="btn b tn-success"  class="btn btn-success" value="Back">Show ALl Student</a>
+                </div>
+                <div class="card-body">
+                <form action="/createnewdata" method="POST" enctype="multipart/form-data">
+
+                    <div class="form-group my-1">
+                        <label for="" class="">Name</label>
+                        <input type="text" class="form-control"  name="name" placeholder="Enter Your Name">
+                    </div>
+                    <div class="form-group my-1">
+                        <label for="" class="">Email</label>
+                        <input type="text" class="form-control"  name="email" placeholder="Enter Your subject">
+                    </div>
+                    <div class="form-group my-1">
+                        <label for="" class="">Semister</label>
+                        <input type="text" class="form-control" name="semister" placeholder="Enter Your semister">
+                    </div>
+                    <div class="form-group my-1">
+                        <label for="" class="">Name of the Versity </label>
+                        <input type="text" class="form-control" name="versity" placeholder="Enter Your versity">
+                    </div>
+                    <div class="form-group my-1">
+                        <label for="" class="">Contact </label>
+                        <input type="text" class="form-control" name="contact" placeholder="Enter Your contact">
+                    </div>
+                    <div class="form-group my-2">
+                        <br>
+                        <img class="updatepreload" src="" alt="">
+                        <br>
+                        <label for="btn_forimagesame"> <img  class="imagesfile"  src="https://media.istockphoto.com/id/1406861840/vector/vintage-camera-with-outline-35-mm-retro-film-photo-camera.jpg?s=612x612&w=0&k=20&c=m2SebyNItg-MFbinKGv83mcVLSN3rI620ytkKpMuTVU=" alt="">
+                        </label>
+
+                        <label for=""></label>
+                        <input type="file" id="btn_forimagesame" name="photo" class="form-control forhide">
+                    </div>
+                    <div class="form-group text-center">
+                        <input type="submit" class="btn btn-success form-control " value="submit" >
+                    </div>
+                </form>    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
